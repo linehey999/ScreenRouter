@@ -1,0 +1,7 @@
+/.specstory/
+/.cursorindexingignore
+/Vue/.idea/
+/Vue/node_modules/
+/Java/.idea/
+/Java/target/
+/.idea/
