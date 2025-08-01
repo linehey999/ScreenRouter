@@ -1,0 +1,25 @@
+@echo off
+echo 数据大屏远程配置系统启动脚本
+echo ================================
+
+echo 正在启动后端服务...
+cd Java
+start "后端服务" cmd /k "mvn spring-boot:run"
+cd ..
+
+echo 等待后端服务启动...
+timeout /t 10 /nobreak > nul
+
+echo 正在启动前端服务...
+cd Vue
+start "前端服务" cmd /k "npm install && npm run dev"
+cd ..
+
+echo.
+echo 系统启动完成！
+echo 后端服务: http://localhost:8080
+echo 前端控制面板: http://localhost:3000/control
+echo 前端大屏显示: http://localhost:3000/screen
+echo.
+echo 按任意键退出...
+pause > nul 

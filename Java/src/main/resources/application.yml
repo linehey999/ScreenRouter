@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: screen-router-backend
+
+logging:
+  level:
+    com.screenrouter: DEBUG
+    org.springframework.web.socket: DEBUG 
